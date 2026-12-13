@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scale of the Soul Intake | Justice Dynamics</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 1rem; background: #0a0a2a; color: #e0e0ff; }
+    h1 { color: #ffd700; }
+    .portal { background: #1a1a4a; padding: 1.5rem; border-radius: 12px; margin: 1rem 0; }
+    button, select, input { padding: 0.5rem; margin: 0.3rem; border-radius: 6px; }
+    .crypto { color: #00ffaa; }
+    .fiat { color: #ffaa00; }
+  </style>
+</head>
+<body>
+  <h1>Scale of the Soul Intake Portal</h1>
+  <p>Justice Dynamics · Fournier Legacy · Truth without illusion</p>
+  <p>Currency intake for Shopify, justdynamics.ca, justdynamics.com</p>
+
+  <div class="portal">
+    <h2 class="fiat">Fiat Currencies</h2>
+    <select id="fiat">
+      <option>CAD (Canada)</option>
+      <option>USD</option>
+      <option>EUR</option>
+      <option>GBP</option>
+      <option>JPY</option>
+      <option>CNY</option>
+      <option>INR</option>
+      <option>AUD</option>
+      <option>CHF</option>
+      <option>+ All major & minor via Stripe/PayPal</option>
+    </select>
+    <input type="number" placeholder="Amount" id="fiatAmount">
+    <button onclick="alert('Fiat intake prototype — connect Stripe/Shopify checkout. No payment processed.')">Intake Fiat</button>
+  </div>
+
+  <div class="portal">
+    <h2 class="crypto">Crypto Rails</h2>
+    <select id="crypto">
+      <option>BTC (Bitcoin)</option>
+      <option>ETH (Ethereum)</option>
+      <option>USDT (Ethereum/Tron/etc.)</option>
+      <option>USDC (Ethereum/Solana/etc.)</option>
+      <option>SOL</option>
+      <option>MATIC (Polygon)</option>
+      <option>BNB</option>
+      <option>XRP</option>
+      <option>ADA</option>
+      <option>+ Major networks</option>
+    </select>
+    <input type="number" placeholder="Amount" id="cryptoAmount">
+    <button onclick="alert('Crypto intake prototype — wallet address / BTCPay / Coinbase Commerce. No funds moved.')">Intake Crypto</button>
+  </div>
+
+  <div class="portal">
+    <h2>Justice Dynamics Wallet (wallet of wallets)</h2>
+    <p>Aggregates and routes across providers. Placeholder for multi-provider routing.</p>
+    <button onclick="alert('JD Wallet prototype — aggregation logic pending owner approval.')">Route via JD Wallet</button>
+  </div>
+
+  <div class="portal">
+    <h2>Shopify Integration</h2>
+    <p>Hooks for justicedynamics.ca storefront. Redirect to Shopify checkout or custom payment app.</p>
+    <button onclick="window.location='https://justicedynamics.ca'">Open justdynamics.ca</button>
+    <button onclick="window.location='https://justdynamics.com'">Open justdynamics.com</button>
+  </div>
+
+  <footer>
+    <p>Prototype built 2026-12-13. No live payments. Owner approval required for any publish, pay, or settings change.</p>
+  </footer>
+</body>
+</html>
